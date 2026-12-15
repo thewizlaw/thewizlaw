@@ -18,8 +18,6 @@
 
 - **[Legal Intel](https://github.com/thewizlaw/legal-intel)** — A legal research prototype using semantic search, BGE-M3 embeddings, pgvector, reranking, and LLM-generated explanations for BNS provisions.
 - **[Boat Detection in Sonar Imagery](https://github.com/thewizlaw/sonar-project)** — A YOLOv8-based object detection project comparing sonar-only training with sonar and optical-image training.
-- **[Ticket Classifier](https://github.com/thewizlaw/ticket_classifier)** — A Python project for analysing and prioritising support tickets using keywords and sentiment.
-- **[DSA with Python](https://github.com/thewizlaw/dsa-with-python)** — Python solutions from data structures and algorithms practice.
 
 ### Technologies
 
