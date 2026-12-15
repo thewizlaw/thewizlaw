@@ -24,14 +24,10 @@
 - **Applied AI & Generative AI** — Building LLM-powered applications with retrieval-augmented generation (RAG), embeddings, vector search, and intelligent workflows.
 - **Machine Learning** — Exploring practical applications of NLP and computer vision, from model integration to experimentation.
 
-### Projects
+### Selected Projects
 
 - **[Legal Intel](https://github.com/thewizlaw/legal-intel)** — A legal research prototype using BGE-M3 embeddings, PostgreSQL/pgvector, semantic retrieval, reranking, and LLM-generated explanations for BNS provisions.
 - **[Boat Detection in Sonar Imagery](https://github.com/thewizlaw/sonar-project)** — A computer vision project using YOLOv8 to explore boat detection in forward-looking sonar imagery and compare different training approaches.
-- **[Scraping Bot](https://github.com/thewizlaw/Scraping_Bot)** — A Selenium-based automation tool that collects company names and website links from Technopark's company directory, then identifies and exports company career-page URLs.
-- **[File Converter](https://github.com/thewizlaw/file_converter)** — A Flask application for converting tabular files and images, including CSV, Excel, PDF table extraction, and image format conversion.
-- **[Ticket Classifier](https://github.com/thewizlaw/ticket_classifier)** — A Python-based support-ticket analyzer that estimates priority using urgency keywords and evaluates ticket sentiment with spaCy and VADER.
-- **[DSA with Python](https://github.com/thewizlaw/dsa-with-python)** — A collection of Python solutions and coding exercises covering common data-structure and algorithm problems.
 
 ### Technologies
 
@@ -39,11 +35,9 @@
 
 **Frontend:** React · Vite
 
-**Backend:** FastAPI · Django · Flask · Node.js · NestJS
+**Backend:** FastAPI · Django · Node.js · NestJS
 
-**Applied AI & ML:** LLM Integration · RAG · Embeddings · Vector Search · Sentence Transformers · FinBERT · spaCy · VADER · PyTorch · YOLOv8
-
-**Automation & Data:** Selenium · Pandas · OpenPyXL
+**Applied AI & ML:** LLM Integration · RAG · Embeddings · Vector Search · Sentence Transformers · FinBERT · PyTorch · YOLOv8
 
 **Databases & Tools:** PostgreSQL · pgvector · MongoDB · Git · Linux
 
