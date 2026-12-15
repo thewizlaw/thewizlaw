@@ -11,19 +11,23 @@
 ---
 
 <p align="center">
-  Full-Stack Software Engineer building web applications and Generative AI solutions — from user interfaces and APIs to intelligent systems powered by LLMs and retrieval.
+  <strong>Software Engineer | Full-Stack Development | Applied AI</strong>
 </p>
 
-### Areas of Interest
+<p align="center">
+  I build end-to-end software applications and practical AI-powered solutions — combining modern frontend experiences, backend systems, APIs, and data-driven intelligence.
+</p>
 
-- **Full-Stack Development** — Building end-to-end applications across frontend, backend, APIs, and databases.
-- **Generative AI** — Exploring LLM applications, retrieval-augmented generation (RAG), embeddings, vector search, and intelligent workflows.
-- **Machine Learning** — Working with NLP, model integration, and computer vision.
+### What I Work On
 
-### Projects
+- **Software Engineering** — Developing full-stack applications, backend services, REST APIs, and database-driven systems.
+- **Applied AI & Generative AI** — Building LLM-powered applications with retrieval-augmented generation (RAG), embeddings, vector search, and intelligent workflows.
+- **Machine Learning** — Exploring practical applications of NLP and computer vision, from model integration to experimentation.
 
-- **[Legal Intel](https://github.com/thewizlaw/legal-intel)** — A legal research prototype combining semantic search, BGE-M3 embeddings, pgvector, reranking, and LLM-generated explanations for BNS provisions.
-- **[Boat Detection in Sonar Imagery](https://github.com/thewizlaw/sonar-project)** — A YOLOv8-based computer vision project comparing sonar-only training with sonar and optical-image training.
+### Selected Projects
+
+- **[Legal Intel](https://github.com/thewizlaw/legal-intel)** — A legal research prototype using BGE-M3 embeddings, PostgreSQL/pgvector, semantic retrieval, reranking, and LLM-generated explanations for BNS provisions.
+- **[Boat Detection in Sonar Imagery](https://github.com/thewizlaw/sonar-project)** — A computer vision project using YOLOv8 to explore boat detection in forward-looking sonar imagery and compare different training approaches.
 
 ### Technologies
 
@@ -33,7 +37,7 @@
 
 **Backend:** FastAPI · Django · Node.js · NestJS
 
-**GenAI & ML:** LLM Integration · RAG · Embeddings · Vector Search · Sentence Transformers · FinBERT · PyTorch · YOLOv8
+**Applied AI & ML:** LLM Integration · RAG · Embeddings · Vector Search · Sentence Transformers · FinBERT · PyTorch · YOLOv8
 
 **Databases & Tools:** PostgreSQL · pgvector · MongoDB · Git · Linux
 
