@@ -11,17 +11,31 @@
 ---
 
 <p align="center">
-  Software engineer interested in backend development, applied AI, and building useful products.
+  Full-Stack Software Engineer building web applications and Generative AI solutions — from user interfaces and APIs to intelligent systems powered by LLMs and retrieval.
 </p>
+
+### Areas of Interest
+
+- **Full-Stack Development** — Building end-to-end applications across frontend, backend, APIs, and databases.
+- **Generative AI** — Exploring LLM applications, retrieval-augmented generation (RAG), embeddings, vector search, and intelligent workflows.
+- **Machine Learning** — Working with NLP, model integration, and computer vision.
 
 ### Projects
 
-- **[Legal Intel](https://github.com/thewizlaw/legal-intel)** — A legal research prototype using semantic search, BGE-M3 embeddings, pgvector, reranking, and LLM-generated explanations for BNS provisions.
-- **[Boat Detection in Sonar Imagery](https://github.com/thewizlaw/sonar-project)** — A YOLOv8-based object detection project comparing sonar-only training with sonar and optical-image training.
+- **[Legal Intel](https://github.com/thewizlaw/legal-intel)** — A legal research prototype combining semantic search, BGE-M3 embeddings, pgvector, reranking, and LLM-generated explanations for BNS provisions.
+- **[Boat Detection in Sonar Imagery](https://github.com/thewizlaw/sonar-project)** — A YOLOv8-based computer vision project comparing sonar-only training with sonar and optical-image training.
 
 ### Technologies
 
-Python · Java · JavaScript · TypeScript · FastAPI · Django · React · PostgreSQL · pgvector · Sentence Transformers · PyTorch · YOLOv8 · OpenCV
+**Languages:** Python · Java · JavaScript · TypeScript · SQL
+
+**Frontend:** React · Vite
+
+**Backend:** FastAPI · Django · Node.js · NestJS
+
+**GenAI & ML:** LLM Integration · RAG · Embeddings · Vector Search · Sentence Transformers · FinBERT · PyTorch · YOLOv8
+
+**Databases & Tools:** PostgreSQL · pgvector · MongoDB · Git · Linux
 
 ---
 
